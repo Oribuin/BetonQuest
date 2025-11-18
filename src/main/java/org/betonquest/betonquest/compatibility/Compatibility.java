@@ -16,6 +16,7 @@ import org.betonquest.betonquest.compatibility.heroes.HeroesIntegratorFactory;
 import org.betonquest.betonquest.compatibility.holograms.HologramIntegrator;
 import org.betonquest.betonquest.compatibility.holograms.HologramProvider;
 import org.betonquest.betonquest.compatibility.holograms.decentholograms.DecentHologramsIntegratorFactory;
+import org.betonquest.betonquest.compatibility.holograms.fancyholograms.FancyHologramsIntegratorFactory;
 import org.betonquest.betonquest.compatibility.holograms.holographicdisplays.HolographicDisplaysIntegratorFactory;
 import org.betonquest.betonquest.compatibility.jobsreborn.JobsRebornIntegratorFactory;
 import org.betonquest.betonquest.compatibility.luckperms.LuckPermsIntegratorFactory;
@@ -263,6 +264,7 @@ public class Compatibility implements Listener {
         register("AuraSkills", new AuraSkillsIntegratorFactory());
         register("DecentHolograms", new DecentHologramsIntegratorFactory(loggerFactory, betonQuestApi.getQuestPackageManager()));
         register("HolographicDisplays", new HolographicDisplaysIntegratorFactory(loggerFactory, betonQuestApi.getQuestPackageManager()));
+        register("FancyHolograms", new FancyHologramsIntegratorFactory(loggerFactory, betonQuestApi.getQuestPackageManager()));
         register("fake-block", new FakeBlockIntegratorFactory());
         register("RedisChat", new RedisChatIntegratorFactory());
         register("Train_Carts", new TrainCartsIntegratorFactory());
